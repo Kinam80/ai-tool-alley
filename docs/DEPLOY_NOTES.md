@@ -52,10 +52,10 @@ checkout: {
 
 - 키 이름은 `ads.json` 의 `tier` 값과 같습니다: `signboard` · `poster` · `rooftop` · `founding`.
 - **값이 `TBD` 일 때(현재)**: 빈 자리 모달의 [이 자리 신청하기 ($15/mo)] 버튼을 누르면
-  → 모달 안에 안내 표시: "온라인 결제는 아직 준비 중입니다. 열리면 이 버튼이 Gumroad 결제 페이지로 연결됩니다. 지금 신청·문의: hancum2@gmail.com (제목에 sign-04 를 적어 주세요)."
+  → 모달 안에 안내 표시: "온라인 결제는 아직 준비 중입니다. 열리면 이 버튼이 Gumroad 결제 페이지로 연결됩니다. 지금 신청·문의: hancum2080@gmail.com (제목에 sign-04 를 적어 주세요)."
   외부 이동·결제·요청은 일어나지 않습니다(버튼은 비활성이 아니라 안내 표시형).
 - **값을 `https://…` URL 로 바꾸면**: 같은 버튼 라벨에 `↗` 가 붙고, 클릭 시 `window.open(url, '_blank', 'noopener')` 로 Gumroad 결제 페이지가 새 탭에서 열립니다. 모달 안에도 URL 안내가 표시됩니다.
-- `contact_email`(기본 `hancum2@gmail.com`, hancum.com 공개 문의 주소), `pending_note` 문구도 같은 파일에서 바꿀 수 있습니다.
+- `contact_email`(기본 `hancum2080@gmail.com`, hancum.com 공개 문의 주소), `pending_note` 문구도 같은 파일에서 바꿀 수 있습니다.
 - `TBD` 판정: `https://` 로 시작하고 `tbd` 가 아닌 값이면 라이브로 간주합니다.
 
 ## 4. `ads.json` 스키마와 상태·렌더 규칙

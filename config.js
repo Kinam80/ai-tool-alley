@@ -23,7 +23,7 @@ window.ALLEY_CONFIG = {
   },
 
   /* 결제 URL 이 TBD 일 때 모달에 보여 줄 신청 문의 (hancum.com 공개 문의 주소) */
-  contact_email: "hancum2@gmail.com",
+  contact_email: "hancum2080@gmail.com",
 
   /* 선택: 문의 안내 문구를 바꾸고 싶을 때 */
   pending_note: "온라인 결제는 아직 준비 중입니다. 열리면 이 버튼이 Gumroad 결제 페이지로 연결됩니다.",
